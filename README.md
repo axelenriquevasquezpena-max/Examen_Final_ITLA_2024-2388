@@ -1,4 +1,4 @@
-**Video de demostración:** pendiente de grabación y de enlace de YouTube. Esta preparación local todavía no constituye la entrega final.
+**Video de demostración:** https://youtu.be/3p77fN-lspU
 
 # Examen final: transferencia por DNS y mitigación
 
